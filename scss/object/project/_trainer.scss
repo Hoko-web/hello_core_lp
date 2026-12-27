@@ -234,12 +234,13 @@
   min-width: 160px;
   color: $color-primary;
   background: $color-bg-white;
-  border-color: $color-bg-white;
+  border-color: $color-primary;
 }
 
 @media (hover: hover) {
   .p-about-nano__btn:hover {
     color: $color-bg-white;
     background: $color-primary;
+    border-color: $color-bg-white;
   }
 }
